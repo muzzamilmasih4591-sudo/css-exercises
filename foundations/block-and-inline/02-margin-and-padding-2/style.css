@@ -4,17 +4,41 @@ body {
 }
 
 .card {
-  width: 400px;
+  width: 500px;
   background: white;
   margin: 16px auto;
+  padding-top: 20px;
+  padding-bottom: 3px;
 }
 
 .title,
 .content,
 .button-container {
   background: dodgerblue;
+  margin: 10px;
+  gap: 2px;
+}
+.title {
+  padding: 10px;
+  font-size: 16px;
+}
+.content {
+  padding: 15px;
+  padding-left: 10px;
+}
+.button-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 5px;
+  height: 50px;
+  padding: 15px;
 }
 
 button {
   background: white;
+  width: 150px;
+  height: 40px;
+  border: 1.5px solid black;
+  padding: 8px 24px;
 }
